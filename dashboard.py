@@ -66,5 +66,6 @@ st.bar_chart(review_counts)
 st.success("Dashboard Loaded Successfully!")
 
 streamlit dasboard link :
+( click below link to view streamlit dasboard )
 Local URL: http://localhost:8501
 Network URL: http://10.207.129.66:8501
