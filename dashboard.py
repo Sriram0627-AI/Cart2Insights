@@ -64,3 +64,7 @@ review_counts = reviews["review_score"].value_counts().sort_index()
 st.bar_chart(review_counts)
 
 st.success("Dashboard Loaded Successfully!")
+
+To View the Streamlit dashbord 
+Local URL: http://localhost:8501
+Network URL: http://10.185.75.66:8501
